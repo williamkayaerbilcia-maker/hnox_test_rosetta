@@ -1,0 +1,377 @@
+********  (C) Copyright Rosetta Commons Member Institutions.  ***************
+* Use of Rosetta for commercial purposes may require purchase of a license. *
+********  See LICENSE.md or email license@uw.edu for more details. **********
+core.init: Checking for fconfig files in pwd and ./rosetta/flags 
+core.init: Rosetta version: rosetta.binary.mac.release-408 r408 2025.37+release.df75a9c48e df75a9c48e763e52a7aa3f5dfba077f4da88dbf5 https://www.rosettacommons.org 2025-09-11T05:47:45.437895
+core.init: Rosetta extras: []
+core.init: command: score_jd2.static.macosclangrelease -s 2kii.pdb -database /Users/azrael/Desktop/rosetta/rosetta.binary.mac.release-408/main/database
+basic.random.init_random_generator: 'RNG device' seed mode, using '/dev/urandom', seed=1321929541 seed_offset=0 real_seed=1321929541
+basic.random.init_random_generator: RandomGenerator:init: Normal mode, seed=1321929541 RG_type=mt19937
+core.scoring.ScoreFunctionFactory: SCOREFUNCTION: ref2015
+core.scoring.etable: Starting energy table calculation
+core.scoring.etable: smooth_etable: changing atr/rep split to bottom of energy well
+core.scoring.etable: smooth_etable: spline smoothing lj etables (maxdis = 6)
+core.scoring.etable: smooth_etable: spline smoothing solvation etables (max_dis = 6)
+core.scoring.etable: Finished calculating energy tables.
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/HBPoly1D.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/HBFadeIntervals.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/HBEval.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/DonStrength.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/AccStrength.csv
+core.chemical.GlobalResidueTypeSet: Finished initializing fa_standard residue type set.  Created 985 residue types
+core.chemical.GlobalResidueTypeSet: Total time to initialize 0.319467 seconds.
+basic.io.database: Database file opened: scoring/score_functions/rama/fd/all.ramaProb
+basic.io.database: Database file opened: scoring/score_functions/rama/fd/prepro.ramaProb
+basic.io.database: Database file opened: scoring/score_functions/omega/omega_ppdep.all.txt
+basic.io.database: Database file opened: scoring/score_functions/omega/omega_ppdep.gly.txt
+basic.io.database: Database file opened: scoring/score_functions/omega/omega_ppdep.pro.txt
+basic.io.database: Database file opened: scoring/score_functions/omega/omega_ppdep.valile.txt
+basic.io.database: Database file opened: scoring/score_functions/P_AA_pp/P_AA
+basic.io.database: Database file opened: scoring/score_functions/P_AA_pp/P_AA_n
+core.scoring.P_AA: shapovalov_lib::shap_p_aa_pp_smooth_level of 1( aka low_smooth ) got activated.
+basic.io.database: Database file opened: scoring/score_functions/P_AA_pp/shapovalov/10deg/kappa131/a20.prop
+protocols.evaluation.ChiWellRmsdEvaluatorCreator: Evaluation Creator active ... 
+protocols.jd2.PDBJobInputter: Instantiate PDBJobInputter
+protocols.jd2.PDBJobInputter: PDBJobInputter::fill_jobs
+protocols.jd2.PDBJobInputter: pushed 2kii.pdb nstruct index 1
+protocols.evaluation.ChiWellRmsdEvaluatorCreator: Evaluation Creator active ... 
+protocols.jd2.PDBJobInputter: PDBJobInputter::pose_from_job
+protocols.jd2.PDBJobInputter: filling pose from PDB 2kii.pdb
+core.import_pose.import_pose: File '2kii.pdb' automatically determined to be of type PDB from contents.
+core.chemical.GlobalResidueTypeSet: Loading (but possibly not actually using) 'HEM' from the PDB components dictionary for residue type 'pdb_HEM'
+core.chemical.GlobalResidueTypeSet: Loading (but possibly not actually using) 'CMO' from the PDB components dictionary for residue type 'pdb_CMO'
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 1 in file 2kii.pdb. Best match rsd_type:  MET:NtermProteinFull
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 29 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 81 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 99 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 111 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 117 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 152 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 161 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 166 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 171 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 184 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 212 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 264 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 282 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 294 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 300 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 335 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 344 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 349 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 354 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 367 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 395 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 447 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 465 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 477 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 483 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 518 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 527 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 532 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 537 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 550 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 578 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 630 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 648 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 660 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 666 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 701 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 710 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 715 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 720 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 733 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 761 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 813 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 831 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 843 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 849 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 884 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 893 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 898 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 903 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 916 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 944 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 996 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1014 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1026 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1032 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1067 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1076 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1081 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1086 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 1099 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1127 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1179 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1197 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1209 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1215 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1250 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1259 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1264 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1269 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 1282 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1310 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1362 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1380 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1392 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1398 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1433 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1442 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1447 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1452 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 1465 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1493 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1545 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1563 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1575 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1581 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1616 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1625 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1630 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1635 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 1648 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1676 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1728 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1746 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1758 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1764 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1799 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1808 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1813 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1818 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 1831 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1859 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1911 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1929 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1941 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1947 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1982 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1991 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 1996 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2001 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 2014 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2042 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2094 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2112 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2124 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2130 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2165 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2174 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2179 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2184 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 2197 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2225 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2277 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2295 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2307 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2313 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2348 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2357 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2362 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2367 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 2380 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2408 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2460 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2478 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2490 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2496 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2531 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2540 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2545 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2550 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 2563 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2591 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2643 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2661 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2673 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2679 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2714 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2723 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2728 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2733 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 2746 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2774 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2826 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2844 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2856 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2862 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2897 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2906 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2911 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2916 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 2929 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 2957 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3009 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3027 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3039 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3045 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3080 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3089 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3094 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3099 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 3112 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3140 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3192 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3210 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3222 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3228 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3263 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3272 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3277 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3282 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 3295 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3323 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3375 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3393 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3405 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3411 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3446 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3455 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3460 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3465 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 3 atoms at position 3478 in file 2kii.pdb. Best match rsd_type:  MET
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3506 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3558 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3576 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3588 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3594 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3629 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3638 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3643 in file 2kii.pdb. Best match rsd_type:  HIS
+core.io.pose_from_sfr.PoseFromSFRBuilder: [ WARNING ] discarding 1 atoms at position 3648 in file 2kii.pdb. Best match rsd_type:  HIS
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 184.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 184  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 367.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 367  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 550.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 550  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 733.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 733  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 916.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 916  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 1099.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 1099  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 1282.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 1282  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 1465.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 1465  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 1648.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 1648  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 1831.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 1831  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 2014.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 2014  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 2197.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 2197  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 2380.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 2380  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 2563.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 2563  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 2746.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 2746  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 2929.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 2929  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 3112.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 3112  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 3295.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 3295  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.chemical.AtomICoor: [ WARNING ] IcoorAtomID::atom_id(): Cannot get atom_id for POLYMER_LOWER of residue MET 3478.  Returning BOGUS ID instead.
+core.conformation.Residue: [ WARNING ] missing an atom: 3478  H   that depends on a nonexistent polymer connection! 
+core.conformation.Residue: [ WARNING ]  --> generating it using idealized coordinates.
+core.conformation.Conformation: Connecting residues: 184 ( MET ) and 2929 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 2.9167 and 1.07627
+core.conformation.Conformation: Connecting residues: 367 ( MET ) and 2014 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 1.69173 and 1.11718
+core.conformation.Conformation: Connecting residues: 550 ( MET ) and 1099 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 2.7267 and 1.64838
+core.conformation.Conformation: Connecting residues: 733 ( MET ) and 3478 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 0.990201 and 1.63657
+core.conformation.Conformation: Connecting residues: 916 ( MET ) and 1282 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 2.27596 and 1.76535
+core.conformation.Conformation: Connecting residues: 1465 ( MET ) and 2197 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 1.67953 and 1.61918
+core.conformation.Conformation: Connecting residues: 1648 ( MET ) and 3112 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 1.99211 and 2.15439
+core.conformation.Conformation: Connecting residues: 1831 ( MET ) and 3295 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 2.04422 and 1.30626
+core.conformation.Conformation: Connecting residues: 2380 ( MET ) and 2563 ( MET ) at atoms  N   and  N  
+core.conformation.Conformation:  with mutual distances: 9.06264 and 8.58567
+core.conformation.Conformation: [ WARNING ] Failed to find a residue connection for residue 2746 with connection point 1
+core.conformation.Conformation: Found disulfide between residues 17 1298
+core.conformation.Conformation: Found disulfide between residues 139 3250
+core.conformation.Conformation: Found disulfide between residues 141 3069
+core.conformation.Conformation: Found disulfide between residues 164 3641
+core.conformation.Conformation: Found disulfide between residues 172 2917
+core.conformation.Conformation: Found disulfide between residues 200 1847
+core.conformation.Conformation: Found disulfide between residues 322 3067
+core.conformation.Conformation: Found disulfide between residues 324 690
+core.conformation.Conformation: Found disulfide between residues 347 3092
+core.conformation.Conformation: Found disulfide between residues 355 3100
+core.conformation.Conformation: Found disulfide between residues 383 1664
+core.conformation.Conformation: Found disulfide between residues 505 2335
+core.conformation.Conformation: Found disulfide between residues 507 1971
+core.conformation.Conformation: Found disulfide between residues 530 2177
+core.conformation.Conformation: Found disulfide between residues 538 1636
+core.conformation.Conformation: Found disulfide between residues 566 932
+core.conformation.Conformation: Found disulfide between residues 688 1420
+core.conformation.Conformation: Found disulfide between residues 713 2360
+core.conformation.Conformation: Found disulfide between residues 721 1819
+core.conformation.Conformation: Found disulfide between residues 749 2579
+core.conformation.Conformation: Found disulfide between residues 871 2518
+core.conformation.Conformation: Found disulfide between residues 873 1239
+core.conformation.Conformation: Found disulfide between residues 896 3275
+core.conformation.Conformation: Found disulfide between residues 904 1453
+core.conformation.Conformation: Found disulfide between residues 1054 2884
+core.conformation.Conformation: Found disulfide between residues 1056 3618
+core.conformation.Conformation: Found disulfide between residues 1079 2909
+core.conformation.Conformation: Found disulfide between residues 1087 3649
+core.conformation.Conformation: Found disulfide between residues 1115 3311
+core.conformation.Conformation: Found disulfide between residues 1237 2701
+core.conformation.Conformation: Found disulfide between residues 1262 1445
+core.conformation.Conformation: Found disulfide between residues 1270 2551
+core.conformation.Conformation: Found disulfide between residues 1422 2337
+core.conformation.Conformation: Found disulfide between residues 1481 2213
+core.conformation.Conformation: Found disulfide between residues 1605 2154
+core.conformation.Conformation: Found disulfide between residues 1628 3458
+core.conformation.Conformation: Found disulfide between residues 1786 1969
+core.conformation.Conformation: Found disulfide between residues 1788 2520
+core.conformation.Conformation: Found disulfide between residues 1811 2726
+core.conformation.Conformation: Found disulfide between residues 1994 2543
+core.conformation.Conformation: Found disulfide between residues 2002 2368
+core.conformation.Conformation: Found disulfide between residues 2030 2762
+core.conformation.Conformation: Found disulfide between residues 2185 3283
+core.conformation.Conformation: Found disulfide between residues 2396 3128
+core.conformation.Conformation: Found disulfide between residues 2703 3252
+core.conformation.Conformation: Found disulfide between residues 2734 3466
+core.conformation.Conformation: Found disulfide between residues 2886 3435
+core.conformation.Conformation: Found disulfide between residues 2945 3494
+core.conformation.Conformation: Found disulfide between residues 3433 3616
+basic.io.database: Database file opened: scoring/score_functions/elec_cp_reps.dat
+core.scoring.elec.util: Read 40 countpair representative atoms
+core.pack.dunbrack.RotamerLibrary: shapovalov_lib_fixes_enable option is true.
+core.pack.dunbrack.RotamerLibrary: shapovalov_lib::shap_dun10_smooth_level of 1( aka lowest_smooth ) got activated.
+core.pack.dunbrack.RotamerLibrary: Binary rotamer library selected: /Users/azrael/Desktop/rosetta/rosetta.binary.mac.release-408/main/database/rotamer/shapovalov/StpDwn_0-0-0/Dunbrack10.lib.bin
+core.pack.dunbrack.RotamerLibrary: Using Dunbrack library binary file '/Users/azrael/Desktop/rosetta/rosetta.binary.mac.release-408/main/database/rotamer/shapovalov/StpDwn_0-0-0/Dunbrack10.lib.bin'.
+core.pack.dunbrack.RotamerLibrary: Dunbrack 2010 library took 0.070395 seconds to load from binary
+protocols.jd2.JobDistributor: 2kii_0001 reported success in 7 seconds
+protocols.jd2.JobDistributor: no more batches to process... 
+protocols.jd2.JobDistributor: 1 jobs considered, 1 jobs attempted in 8 seconds

@@ -1,0 +1,3 @@
+SEQUENCE: 
+SCORE: total_score       score dslf_fa13    fa_atr    fa_dun   fa_elec fa_intra_rep fa_intra_sol_xover4              fa_rep              fa_sol hbond_bb_sc hbond_lr_bb    hbond_sc hbond_sr_bb linear_chainbreak lk_ball_wtd       omega overlap_chainbreak            p_aa_pp pro_close rama_prepro         ref        time yhh_planarity description 
+SCORE: 189644112.444 189644112.000  2682.707 -913905.943 13308.382 -141162.980       59.230             994.918       190132300.099          611389.973    -258.433  -26621.809    -408.998   -1072.818             0.000  -36361.347     -44.742              0.000           -145.520    66.305    1886.897    1382.143       5.000        24.381 2kii_0001
